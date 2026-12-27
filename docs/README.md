@@ -4,8 +4,14 @@
 
 A visual novel about a cat called Frisk who doesn't want to be alone for New Year's.
 
+You can play it in browser on itch.io
+
 Demo: https://that-blob.itch.io/7-more-days
 
 Space to advance dialogue and back button to go back
+
+### About this project
+
+I made the first doodle of Frisk in my Algebra class and I started drawing him a lot. I also created some other characters which you'll meet later. When Hack Club Voyage launched, I decided to make a game about them, since I'd been wanting to make a visual novel but I never had an idea.
 
 No AI used at all :D
