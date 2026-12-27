@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://c7lcqglg0khn1"]
+
+[ext_resource type="Theme" uid="uid://b2sdq77gpimgk" path="res://theme/theme.tres" id="1_i2gav"]
+
+[node name="controls" type="Control" unique_id=43886718]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 4604.0
+offset_bottom = 2592.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=342344687]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2303.0
+offset_top = -885.0
+offset_right = 2305.0
+offset_bottom = -65.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_i2gav")
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="dialogue_box" type="Panel" parent="HBoxContainer" unique_id=559744376]
+custom_minimum_size = Vector2(3600, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=50692288]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="back" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=657319342]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+text = "Back"
+
+[node name="skip" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1164710739]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+toggle_mode = true
+text = "Skip"
+
+[node name="save" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=756579396]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+disabled = true
+text = "Save"
+
+[node name="menu" type="Button" parent="HBoxContainer/VBoxContainer" unique_id=1515079534]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+disabled = true
+text = "Menu"

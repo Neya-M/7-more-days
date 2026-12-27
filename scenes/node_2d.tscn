@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://ctho1ytpyv205"]
+
+[ext_resource type="Texture2D" uid="uid://btmk55ejol0yi" path="res://backgrounds/grass.png" id="1_4vge2"]
+[ext_resource type="Theme" uid="uid://b2sdq77gpimgk" path="res://theme/theme.tres" id="2_4dvvg"]
+[ext_resource type="Texture2D" uid="uid://dngjnr70mk4s7" path="res://backgrounds/dec24.png" id="2_j7wrs"]
+[ext_resource type="Texture2D" uid="uid://diuxso3r0o4fd" path="res://avatars/hand.png" id="3_j7wrs"]
+[ext_resource type="Script" uid="uid://goggfiqok4h3" path="res://scenes/controls.gd" id="4_04qyp"]
+[ext_resource type="Texture2D" uid="uid://cijydrotx7hld" path="res://profiles/normal.png" id="4_4vge2"]
+
+[node name="Node2D" type="Node2D" unique_id=404625490]
+
+[node name="wallpaper" type="TextureRect" parent="." unique_id=1818906094]
+offset_right = 4604.0
+offset_bottom = 2592.0
+texture = ExtResource("1_4vge2")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="background" type="TextureRect" parent="." unique_id=1757626286]
+offset_right = 4604.0
+offset_bottom = 2592.0
+texture = ExtResource("2_j7wrs")
+
+[node name="other" type="Sprite2D" parent="." unique_id=1057346515]
+position = Vector2(752, 1092)
+texture = ExtResource("3_j7wrs")
+
+[node name="controls" type="Control" parent="." unique_id=43886718]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 4604.0
+offset_bottom = 2592.0
+theme = ExtResource("2_4dvvg")
+script = ExtResource("4_04qyp")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="controls" unique_id=342344687]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2303.0
+offset_top = -885.0
+offset_right = 2305.0
+offset_bottom = -65.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("2_4dvvg")
+theme_override_constants/separation = 80
+alignment = 1
+
+[node name="dialogue_box" type="Panel" parent="controls/HBoxContainer" unique_id=559744376]
+custom_minimum_size = Vector2(3600, 0)
+layout_mode = 2
+
+[node name="profile" type="Sprite2D" parent="controls/HBoxContainer/dialogue_box" unique_id=557579150]
+position = Vector2(326, 325)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_4vge2")
+
+[node name="speaker_name" type="Label" parent="controls/HBoxContainer/dialogue_box" unique_id=979030791]
+layout_mode = 0
+offset_left = 656.0
+offset_top = 75.0
+offset_right = 3520.0
+offset_bottom = 175.0
+theme_override_colors/font_color = Color(0.8392157, 0.74509805, 0.3254902, 1)
+theme_override_font_sizes/font_size = 100
+text = "Frisk"
+
+[node name="dialogue" type="Label" parent="controls/HBoxContainer/dialogue_box" unique_id=161188723]
+layout_mode = 0
+offset_left = 656.0
+offset_top = 234.0
+offset_right = 3520.0
+offset_bottom = 740.0
+theme_override_colors/font_color = Color(0.8392157, 0.74509805, 0.3254902, 1)
+theme_override_constants/line_spacing = 20
+text = "What did I even do this year?"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="controls/HBoxContainer" unique_id=50692288]
+custom_minimum_size = Vector2(800, 0)
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="back" type="Button" parent="controls/HBoxContainer/VBoxContainer" unique_id=657319342]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+focus_mode = 0
+text = "Back"
+
+[node name="skip" type="Button" parent="controls/HBoxContainer/VBoxContainer" unique_id=1164710739]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+focus_mode = 0
+disabled = true
+toggle_mode = true
+text = "Skip"
+
+[node name="save" type="Button" parent="controls/HBoxContainer/VBoxContainer" unique_id=756579396]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+focus_mode = 0
+disabled = true
+text = "Save"
+
+[node name="menu" type="Button" parent="controls/HBoxContainer/VBoxContainer" unique_id=1515079534]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+focus_mode = 0
+disabled = true
+text = "Menu"
+
+[connection signal="pressed" from="controls/HBoxContainer/VBoxContainer/back" to="controls" method="_on_back_pressed"]
